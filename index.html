@@ -14,6 +14,11 @@
 
 [hidden]{display:none!important}.pole-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.pole-dates{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}.pole-date{background:var(--panel);border:1px solid var(--border);color:var(--soft);padding:7px 13px;border-radius:7px}.pole-date.selected{background:#1f4049;border-color:var(--accent);color:var(--accent)}.pole-chart{width:100%;height:clamp(250px,32vw,350px);display:block;margin:8px 0 7px;background:#0b1722;border:1px solid #274250;border-radius:10px}.pole-card{min-width:0}.pole-card .miniheading{color:var(--ink);font-size:16px}.pole-result{border-top:1px solid var(--border);padding-top:13px;margin-top:9px}.pole-name{font-size:21px;font-weight:650;color:var(--warm);line-height:1.3}.pole-constellation{color:var(--ink);font-size:14px;margin-top:3px}.pole-detail{color:var(--muted);font-size:12px;margin-top:7px}.pole-key{display:flex;flex-wrap:wrap;gap:9px 20px;font-size:12px;color:var(--soft);padding:12px 0 0;align-items:center}.keymark{display:inline-block;width:13px;text-align:center;margin-right:5px;color:var(--accent);font-weight:800}.keymark.star{color:var(--warm)}.keymark.guide{color:#709bab}.pole-date-label{font-size:14px;color:var(--accent);font-weight:600;margin:0 0 11px}.pole-context{margin:0 0 11px;color:var(--muted);font-size:12px}.pole-only-nav a:not([href="#poleSection"]){display:none}.pole-only-nav a[href="#laterSeasons"]{display:inline}.pole-mini-seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:14px}.pole-mini-seasons .season{border:1px solid var(--border);border-radius:8px;background:var(--panel);padding:12px}.pole-mini-seasons .sign{font-size:17px}.pole-mini-seasons .season-name{font-size:11px}.pole-mini-seasons .position{font-size:12px}
 @media(max-width:560px){nav a[href="#poleSection"]{display:inline!important}nav a[href="#orbit"],nav a[href="#earth"]{display:none!important}.pole-chart{height:280px}.pole-mini-seasons{grid-template-columns:repeat(2,1fr)}.pole-date{padding:6px 9px}}
+
+/* Celestial motion: the reference sky is fixed, the pole travels across it. */
+.pole-cycle-card{display:grid;grid-template-columns:minmax(240px,1.1fr) minmax(230px,.9fr);gap:22px;align-items:center;margin-bottom:14px;padding:16px 20px}.cycle-chart{display:block;width:100%;height:320px}.cycle-controls{min-width:0;padding:5px 0}.cycle-controls .pole-date-label{font-size:26px;line-height:1.25;color:var(--ink);font-weight:650;letter-spacing:-.025em;margin:5px 0 4px}.cycle-controls .subcaption{margin-bottom:12px}.pole-dates{margin:12px 0;gap:6px}.pole-date{flex:1;min-width:0;text-align:left;padding:8px 9px;line-height:1.25;font-size:12px}.pole-date span{display:block;font-size:10px;margin-top:3px;color:var(--muted)}.pole-date.selected span{color:#b3e6df}.cycle-slider-row{margin:14px 0 4px}.cycle-slider-row input{width:100%}.cycle-slider-labels{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.cycle-instructions{font-size:12px;color:var(--soft);margin:14px 0 0}.cycle-instructions strong{color:var(--accent)}.polarity-layout{display:grid;grid-template-columns:minmax(0,1fr) 94px minmax(0,1fr);gap:10px;align-items:start}.pole-card{padding:14px;min-width:0}.pole-card .miniheading{font-size:15px}.pole-chart{height:330px;background:#0a151f;margin:10px 0 5px}.pole-axis-bridge{padding:18px 0 0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;align-self:center;color:var(--muted);font-size:10px;line-height:1.35}.pole-axis-bridge canvas{display:block;width:92px;height:130px}.pole-axis-bridge strong{font-size:11px;color:var(--accent);font-weight:600}.pole-axis-bridge .subcaption{font-size:10px}.pole-constellation{color:#d3e5eb}.pole-result{padding-top:11px}.pole-name{font-size:20px;overflow-wrap:anywhere}.pole-detail{font-size:12px}.pole-key{gap:10px 17px;padding:10px 0 3px}.keymark.path{color:#77dfd1}.pole-card-caption{font-size:11px;color:var(--muted);margin-top:2px}.pole-constellation-pill{display:inline-block;color:var(--soft);font-size:11px;border:1px solid var(--border);border-radius:100px;padding:3px 9px;margin:6px 0 0}.pole-cycle-label{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.pole-cycle-label:before{content:"";display:block;width:16px;border-top:2px solid var(--accent)}.cycle-controls .miniheading{font-size:17px}
+@media(max-width:1100px){.polarity-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pole-axis-bridge{grid-column:1/-1;grid-row:2;padding:0;flex-direction:row;justify-content:center;gap:10px;margin:-4px 0;text-align:left}.pole-axis-bridge canvas{width:62px;height:75px}.pole-chart{height:310px}}
+@media(max-width:670px){.pole-cycle-card{grid-template-columns:1fr;gap:6px;padding:14px}.cycle-chart{height:300px}.cycle-controls{padding:0}.polarity-layout{grid-template-columns:1fr;gap:8px}.pole-axis-bridge{grid-column:auto;grid-row:2}.pole-chart{height:330px}.pole-card{padding:14px}.cycle-controls .pole-date-label{font-size:24px}}
 </style></head>
 <body>
 <header><div class="shell topbar"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span> Ancient Earth Atlas</a><nav aria-label="Page sections"><a href="#timeline">Timeline</a><a href="#seasons">Seasons</a><a href="#poleSection">Pole stars</a><a href="#orbit">Orbit</a><a href="#earth">Earth</a></nav><span class="top-tag">Sidereal · Lahiri framework</span></div></header>
@@ -27,13 +32,22 @@
 <div class="phase-group" id="phaseGroup"></div><div class="phase-buttons" id="phaseButtons"></div>
 <div class="slider-row"><label for="time" class="visually-hidden">Select age boundary</label><input type="range" min="0" max="9" step="1" value="0" class="slider" id="time"><div class="slider-label"><span id="sliderStart"></span><span id="sliderEnd"></span></div></div><div class="timeline-foot"><span>Approximate BC years · rising time from left to right · zodiac degrees decrease.</span><span id="interval" aria-live="polite"></span></div></div></section>
 <section id="seasons" class="section"><div class="section-head"><div><h2>Equinoxes & solstices</h2><p>Mean sidereal solar longitude at the four seasonal points.</p></div></div><div class="two-col"><div class="card wheel-card"><div class="miniheading">Seasonal sky</div><div class="subcaption">Equal 30° sidereal zodiac · Sun's positions</div><div class="canvas-wrap"><canvas id="wheel" role="img" aria-label="Seasonal zodiac wheel. The four seasonal points are also listed in text."></canvas></div><div class="small-note">The zodiac orientation is schematic, not a view of the constellations.</div></div><div class="card"><div class="season-grid" id="seasonsGrid"></div><p class="small-note" id="seasonNote">Northern Hemisphere seasons are shown; the Southern Hemisphere experiences the opposite seasons. Pada labels use the interval immediately after the selected boundary.</p></div></div></section>
-<section id="poleSection" class="section"><div class="section-head"><div><h2>Celestial pole stars</h2><p>Follow the north and south ends of Earth’s axis through the surrounding constellations.</p></div></div>
-<div class="pole-dates" id="poleDates" aria-label="Pole diagram epoch"></div>
-<div class="pole-date-label" id="poleEpoch" aria-live="polite"></div>
-<div class="two-col"><article class="card pole-card"><div class="miniheading">North celestial pole</div><canvas class="pole-chart" id="northSky" role="img" aria-label="Northern polar sky"></canvas><div class="pole-result" id="northResult"></div></article>
-<article class="card pole-card"><div class="miniheading">South celestial pole</div><canvas class="pole-chart" id="southSky" role="img" aria-label="Southern polar sky"></canvas><div class="pole-result" id="southResult"></div></article></div>
-<div class="pole-key"><span><span class="keymark">✛</span>Geometric celestial pole</span><span><span class="keymark star">★</span>Nearest bright catalog star</span><span><span class="keymark guide">━</span>Constellation guides</span><span>Outer circle: 15° from pole</span></div>
-<p class="small-note">Approximate mean celestial poles with modeled stellar proper motion. Candidates are the nearest catalog stars of magnitude 5.5 or brighter, not necessarily exactly on either pole. Constellations use modern IAU sky regions; guides are approximate. This is axial precession, not a geographic pole shift.</p></section>
+<section id="poleSection" class="section">
+<div class="section-head"><div><h2>Celestial pole motion</h2><p>See where Earth's axis points as the ages progress.</p></div></div>
+<div class="card pole-cycle-card">
+<div><div class="miniheading">Precessional cycle</div><div class="subcaption">North pole · all calendar ages</div><canvas id="cycleSky" class="cycle-chart" role="img" aria-label="North celestial pole path across all calendar ages"></canvas></div>
+<div class="cycle-controls"><div class="pole-cycle-label" id="cycleAge"></div><div class="pole-date-label" id="poleEpoch" aria-live="polite"></div><div class="subcaption" id="cycleRange"></div>
+<div class="pole-dates" id="poleDates" aria-label="Choose the beginning, middle or end of the age"></div>
+<div class="cycle-slider-row"><label class="visually-hidden" for="poleSlider">Selected pole epoch</label><input type="range" class="slider" id="poleSlider" min="0" max="9" step="1" value="0"><div class="cycle-slider-labels"><span id="poleStart"></span><span id="poleEnd"></span></div></div>
+<p class="cycle-instructions"><strong>Follow the turquoise path.</strong> Move the slider to see the pole travel across the same stars for this age.</p></div>
+</div>
+<div class="pole-key"><span><span class="keymark">✛</span>Selected pole</span><span><span class="keymark path">→</span>Direction of precession</span><span><span class="keymark star">●</span>Nearest bright star</span><span><span class="keymark guide">━</span>Constellation lines</span></div>
+<div class="polarity-layout">
+<article class="card pole-card"><div class="miniheading">North celestial pole</div><div class="pole-card-caption" id="northCaption"></div><canvas class="pole-chart" id="northSky" role="img" aria-label="Northern polar sky"></canvas><div class="pole-result" id="northResult"></div></article>
+<div class="pole-axis-bridge"><canvas id="poleEarth" role="img" aria-label="Earth's axis pointing toward opposite celestial poles"></canvas><div><strong>One axis</strong><div>Opposite ends</div><div id="poleEarthTilt" class="subcaption"></div></div></div>
+<article class="card pole-card"><div class="miniheading">South celestial pole</div><div class="pole-card-caption" id="southCaption"></div><canvas class="pole-chart" id="southSky" role="img" aria-label="Southern polar sky"></canvas><div class="pole-result" id="southResult"></div></article>
+</div>
+<p class="small-note">The reference star field stays fixed at the middle sample of each age (15° radius). The pole and selected star marker follow the modeled epoch. Constellation names are modern guides; star positions and long-term precession are approximate. A changing celestial pole does not indicate movement of Earth's geographic poles.</p></section>
 <section id="laterSeasons" class="section" hidden><div class="section-head"><div><h2>Equinoxes & solstices</h2><p>Seasonal signs at the selected age sample, in the equal-sign Lahiri framework.</p></div></div><div id="laterSeasonCards" class="pole-mini-seasons"></div></section>
 <section id="orbit" class="section"><div class="section-head"><div><h2>Earth's orientation & orbit</h2><p>Separate the changing direction of Earth's spin axis from physical pole movement.</p></div></div><div class="two-col"><div class="card"><div class="miniheading">Celestial poles & latitude</div><p class="subcaption">Axis relative to the ecliptic plane · not a geographic pole shift.</p><canvas id="axisCanvas" class="axial-figure" role="img" aria-label="Earth tilt schematic. Numerical values are listed beneath."></canvas><div class="geometry-stats" id="poleStats"></div></div><div class="card"><div class="miniheading">Orbital geometry</div><p class="subcaption">Earth's orbit and the solstice/equinox directions · eccentricity exaggerated in drawing.</p><canvas id="orbitCanvas" class="axial-figure" role="img" aria-label="Earth's orbit with perihelion and aphelion. Numerical values are listed beneath."></canvas><div class="geometry-stats" id="orbitStats"></div></div></div>
 <div class="card chart-card" style="margin-top:14px"><div class="chart-top"><div><div class="miniheading">Summer insolation by hemisphere</div><div class="subcaption">Top-of-atmosphere monthly mean solar radiation · NOAA Berger & Loutre (1991)</div></div><div class="seg" aria-label="Latitude pair"><button id="lat65" class="selected" aria-pressed="true">65° N/S</button><button id="lat15" aria-pressed="false">15° N/S</button></div></div><div class="chart-values"><div class="chart-val"><span class="line-key"></span><div><span id="nLabel">65° N · July</span><strong id="nVal"></strong></div></div><div class="chart-val"><span class="line-key s"></span><div><span id="sLabel">65° S · January</span><strong id="sVal"></strong></div></div></div><canvas id="insolation" class="chart-canvas" role="img" aria-label="Line chart of July northern and January southern insolation, with selected values displayed above and a data table below."></canvas><p class="small-note">Select a timeline boundary or a point on this chart. Values are interpolated from 1,000-year orbital samples, not measured ancient weather. July and January are model month conventions rather than ancient calendar dates.</p></div></section>
@@ -97,43 +111,181 @@ function laterSeasonSigns(){
   return '<div class="season"><div class="season-name">'+s+'</div><div class="sign">'+GLYPHS[k]+' '+SIGNS[k]+'</div><div class="position">N: '+northSeasons[j]+' · S: '+southSeasons[j]+'</div></div>'
  }).join('');
 }
-function renderPole(sample){
- poleSample=sample;const samples=POLE_DATA[activeAge],d=samples[sample];
- // The existing pada timeline drives the detailed ages; the other ages have their own date choices.
- const ids=poleOnly?samples.map((s,i)=>i):[0,5,9];
- $('poleDates').innerHTML=ids.map(i=>{
-  const label=i===0?'Beginning':i===samples.length-1?'End':(activeAge===12&&i===2?'2026':poleOnly?'Middle':'Mid-age');
-  return '<button class="pole-date '+(sample===i?'selected':'')+'" data-pole-sample="'+i+'" aria-pressed="'+(sample===i)+'">'+label+' · '+samples[i].year+'</button>'
- }).join('');
- $('poleEpoch').textContent='Selected epoch · '+d.year;
- if(poleOnly)laterSeasonSigns();
- ['north','south'].forEach(h=>{
-  const a=d[h];
-  $(h+'Result').innerHTML='<div class="subcaption">Nearest bright star</div><div class="pole-name">'+a.name+'</div><div class="pole-constellation">'+a.constellation+'</div><div class="pole-detail">Angular distance: <strong>'+a.distance.toFixed(2)+'°</strong> · Apparent magnitude: '+a.mag.toFixed(2)+'</div><div class="pole-detail">Pole lies in <strong>'+a.poleConstellation+'</strong>'+(a.designation?' · HR '+a.hr:'')+'</div>';
-  $(h+'Sky').setAttribute('aria-label',h+' celestial pole in '+a.poleConstellation+'; nearest bright star '+a.name+' in '+a.constellation+', '+a.distance.toFixed(2)+' degrees away');
-  drawPole(h+'Sky',a)
+// Long-term mean equator pole: Vondrak, Capitaine & Wallace (2011), Table 2.
+// Polynomial coefficients agree with the corrected public ERFA ltpequ reference.
+const AGE_ROOTS=[-25598.404750831854,-23530.88537555014,-21450.304104468793,-19348.595331693465,-17220.61189089797,-15065.310617559295,-12886.147595563092,-10690.208232731467,-8485.571422144727,-6279.246244456391,-4077.748443511264,-1887.6303138953622,285.70587795601796,2439.3324654093276];
+const EQU_TERMS=[[256.75,-819.940624,75004.344875,81491.287984,1558.515853],[708.15,-8444.676815,624.033993,787.163481,7774.939698],[274.2,2600.009459,1251.136893,1251.296102,-2219.534038],[241.45,2755.175630,-1102.212834,-1257.950837,-2523.969396],[2309,-167.659835,-2660.664980,-2966.799730,247.850422],[492.2,871.855056,699.291817,639.744522,-846.485643],[396.1,44.769698,153.167220,131.600209,-1393.124055],[288.9,-512.313065,-950.865637,-445.040117,368.526116],[231.1,-819.415595,499.754645,584.522874,749.045012],[1610,-538.071099,-145.188210,-89.756563,444.704518],[620,-189.793622,558.116553,524.429630,235.934465],[157.87,-402.922932,-23.923029,-13.549067,374.049623],[220.3,179.516345,-165.405086,-210.157124,-171.330180],[1200,-9.814756,9.344131,-44.919798,-22.899655]];
+const CONST_LABELS=[[[["Ursa Minor",4.54,-4.35]],[["Chamaeleon",-9.87,0.53],["Octans",4.47,-7.57],["Mensa",1.83,11.41],["Hydrus",10.68,4.28]]],[[["Ursa Minor",3.57,11.19],["Cepheus",0.32,-6.37]],[["Musca",-9.54,6.58],["Chamaeleon",-0.33,-1.24],["Carina",2.79,9.76]]],[[["Cepheus",2.47,-3.73]],[["Carina",-1.07,4.75],["Musca",-11.37,-4.8],["Chamaeleon",-1.43,-11.77],["Volans",9.44,-1.28],["Vela",4.8,12.62]]],[[["Cepheus",-2.25,4.66],["Lacerta",-9.86,-7.37]],[["Carina",-3.01,-3.88],["Vela",0.76,6.2],["Volans",5.09,-9.97]]],[[["Cygnus",5.39,-1.63],["Cepheus",-4.28,12.64]],[["Vela",-6.25,-0.61],["Carina",0.17,-5.6],["Pyxis",1.38,11.58],["Puppis",4.16,5.53]]],[[["Lyra",7.96,-6.61],["Cygnus",-5.07,2.0]],[["Puppis",-1.26,5.81],["Carina",1.87,-6.06]]],[[["Lyra",-5.05,-4.31],["Hercules",8.03,-7.64],["Draco",6.14,11.32]],[["Columba",6.18,4.32],["Canis Major",-5.22,11.73],["Puppis",-6.66,0.41],["Carina",-1.36,-6.99]]],[[["Hercules",2.17,-4.86],["Draco",-3.44,11.21]],[["Columba",-7.1,5.18],["Caelum",6.16,1.74],["Eridanus",10.79,8.36],["Pictor",-4.65,-11.91]]],[[["Hercules",-3.31,-4.07],["Draco",-3.45,11.69]],[["Eridanus",5.16,7.91],["Caelum",-6.33,6.12],["Dorado",-3.66,-8.59],["Horologium",6.79,-1.23]]],[[["Draco",-2.68,7.82],["Bo\u00f6tes",6.47,-5.65],["Hercules",-10.22,-8.12]],[["Eridanus",4.87,6.62],["Horologium",3.0,-2.76],["Reticulum",-6.41,-8.95],["Hydrus",5.54,-11.81],["Dorado",-11.14,-1.05]]],[[["Ursa Major",8.88,-7.7],["Draco",-3.81,1.06],["Ursa Minor",-4.17,10.11],["Bo\u00f6tes",-1.56,-11.54]],[["Hydrus",-1.57,-4.99],["Horologium",-5.26,6.65],["Tucana",11.63,-3.7],["Reticulum",-12.16,-2.19],["Eridanus",1.74,9.84]]],[[["Ursa Minor",-7.24,6.11],["Draco",2.09,-5.83]],[["Hydrus",-5.19,3.82],["Tucana",5.82,9.4],["Octans",7.57,-8.04]]],[[["Ursa Minor",-7.01,-1.49]],[["Apus",9.55,-9.49],["Octans",4.86,0.61],["Mensa",-13.75,0.44],["Hydrus",-6.51,7.62]]]];
+const RAD=Math.PI/180,clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const dot3=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+const cross3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const unit3=a=>{const n=Math.hypot(...a);return a.map(v=>v/n)};
+function meanPole(year,hemisphere='north'){
+ const t=(year-2000)/100;
+ let x=5453.282155+.4252841*t-.00037173*t*t-.000000152*t*t*t;
+ let y=-73750.930350-.7675452*t-.00018725*t*t+.000000231*t*t*t;
+ for(const [period,cx,cy,sx,sy] of EQU_TERMS){const a=2*Math.PI*t/period;x+=Math.cos(a)*cx+Math.sin(a)*sx;y+=Math.cos(a)*cy+Math.sin(a)*sy}
+ x*=RAD/3600;y*=RAD/3600;
+ const p=[x,y,Math.sqrt(Math.max(0,1-x*x-y*y))];return hemisphere==='south'?p.map(v=>-v):p
+}
+function referenceFrame(p){
+ const raw=cross3([0,0,1],p),e=Math.hypot(...raw)>1e-8?unit3(raw):[0,1,0];
+ return {p,e,n:cross3(p,e)}
+}
+function projectSky(q,frame){
+ const a=Math.acos(clamp(dot3(q,frame.p),-1,1)),k=a<1e-10?1/RAD:a/(Math.sin(a)*RAD);
+ return [-dot3(q,frame.e)*k,dot3(q,frame.n)*k]
+}
+function unprojectSky(point,frame){
+ const [x,y]=point,r=Math.hypot(x,y),a=r*RAD;
+ if(r<1e-9)return frame.p.slice();
+ return unit3(frame.p.map((v,j)=>Math.cos(a)*v+Math.sin(a)*(-x/r*frame.e[j]+y/r*frame.n[j])))
+}
+function sampleYears(i){
+ const a=AGE_ROOTS[i],b=AGE_ROOTS[i+1];
+ if(i<2)return PHASES_BY_AGE[i===0?'Pisces':'Aquarius'].map(p=>1950-p[6]);
+ return i===12?[a,(a+b)/2,2026.965,b]:[a,(a+b)/2,b];
+}
+function formatEpoch(r){return r.year.replace(/,/g,'')}
+const TRACKS=AGE_ROOTS.slice(0,-1).map((a,i)=>Array.from({length:65},(_,j)=>meanPole(a+(AGE_ROOTS[i+1]-a)*j/64)));
+const ECLIPTIC_FRAME=referenceFrame([0,-Math.sin(23.4392911*RAD),Math.cos(23.4392911*RAD)]);
+const OVERVIEW_TRACKS=TRACKS.map(t=>t.map(p=>projectSky(p,ECLIPTIC_FRAME)));
+function poleMarker(c,x,y,co='#77dfd1'){
+ circle(c,x,y,7,'#0b1722',co,1.5);
+ line(c,x-11,y,x-3,y,co,1.8);line(c,x+3,y,x+11,y,co,1.8);
+ line(c,x,y-11,x,y-3,co,1.8);line(c,x,y+3,x,y+11,co,1.8);
+ circle(c,x,y,2,co)
+}
+function strokeTrack(c,points,color,width=2,dash=[]){
+ if(!points.length)return;
+ c.beginPath();c.moveTo(...points[0]);for(let j=1;j<points.length;j++)c.lineTo(...points[j]);c.strokeStyle=color;c.lineWidth=width;c.lineJoin='round';c.lineCap='round';c.setLineDash(dash);c.stroke();c.setLineDash([])
+}
+function pathArrow(c,a,b,color,width=2){
+ const theta=Math.atan2(b[1]-a[1],b[0]-a[0]),len=8;
+ c.beginPath();c.moveTo(b[0]-len*Math.cos(theta-.55),b[1]-len*Math.sin(theta-.55));c.lineTo(...b);c.lineTo(b[0]-len*Math.cos(theta+.55),b[1]-len*Math.sin(theta+.55));c.strokeStyle=color;c.lineWidth=width;c.lineJoin='round';c.lineCap='round';c.stroke()
+}
+function drawCycle(year){
+ const {c,w,h}=canvas('cycleSky');
+ if(w<20||h<20)return;
+ const cx=w/2,cy=h/2,r=Math.min(w,h)*.34,s=r/26,xy=p=>[cx+p[0]*s,cy-p[1]*s];
+ // Ecliptic-centered view: the calendar covers a little over one precessional cycle.
+ [10,20,26].forEach(d=>circle(c,cx,cy,d*s,null,'#294252',.8));
+ line(c,cx-r,cy,cx+r,cy,'#243d4c',.7,[3,5]);line(c,cx,cy-r,cx,cy+r,'#243d4c',.7,[3,5]);
+ circle(c,cx,cy,3,'#7797a8');label(c,'Ecliptic pole',cx,cy+15,'#88a2b0',10);
+ OVERVIEW_TRACKS.forEach((track,i)=>strokeTrack(c,track.map(xy),i===12?'#72899a':'#486575',i===12?1.35:1.8,i===12?[3,3]:[]));
+ const path=OVERVIEW_TRACKS[activeAge].map(xy);
+ strokeTrack(c,path,'#77dfd1',3.4);
+ pathArrow(c,path[49],path[55],'#77dfd1',2.2);
+ OVERVIEW_TRACKS.slice(0,12).forEach((p,i)=>{
+  const q=p[32],a=Math.atan2(q[1],q[0]),rr=r+17;
+  const x=cx+rr*Math.cos(a),y=cy-rr*Math.sin(a);
+  label(c,AGE_SERIES[i][0],x,y,i===activeAge||i===0&&activeAge===12?'#77dfd1':'#a1b4c2',16,'center',i===activeAge?'700':'500')
  });
+ // Highlight the exact selected pole; the two adjacent repeats of Pisces are kept as separate arcs.
+ circle(c,...path[0],3,'#0b1722','#77dfd1',1.4);
+ circle(c,...path.at(-1),3,'#77dfd1');
+ const chosen=xy(projectSky(meanPole(year),ECLIPTIC_FRAME));poleMarker(c,...chosen);
+ label(c,'25,599 BC → 2,439 AD',cx,h-12,'#92a9b6',10)
 }
-$('poleDates').addEventListener('click',e=>{const b=e.target.closest('button[data-pole-sample]');if(!b)return;const i=Number(b.dataset.poleSample);if(poleOnly)renderPole(i);else select(i)});
-function drawPole(id,d){
- const {c,w,h}=canvas(id),cx=w/2,cy=h/2,r=Math.min(w,h)*.43,scale=r/15,X=x=>cx+x*scale,Y=y=>cy-y*scale;
- if(r<=0)return;
+function chartLabel(c,text,x,y,color,occupied,w,h,preferred='above'){
+ c.font='600 11px '+getComputedStyle(document.body).fontFamily;
+ const m=c.measureText(text).width,tw=m+12,th=20,offset=17;
+ const choices=preferred==='below'?[[x-tw/2,y+offset],[x+offset,y-th/2],[x-tw-offset,y-th/2],[x-tw/2,y-th-offset]]:[[x-tw/2,y-th-offset],[x+offset,y-th/2],[x-tw-offset,y-th/2],[x-tw/2,y+offset]];
+ let found=null;
+ for(let [u,v] of choices){
+  u=clamp(u,5,Math.max(5,w-tw-5));v=clamp(v,5,Math.max(5,h-th-5));
+  if(occupied.every(b=>u+tw+4<b[0]||u>b[0]+b[2]+4||v+th+4<b[1]||v>b[1]+b[3]+4)){found=[u,v,tw,th];break}
+ }
+ if(!found)return;
+ const [u,v,ww,hh]=found;occupied.push(found);
+ // Fine leader line and a dark label background keep labels legible over the sky.
+ line(c,x,y,clamp(x,u,u+ww),clamp(y,v,v+hh),color,.7,[2,3]);
+ c.fillStyle='#10212e';c.fillRect(u,v,ww,hh);
+ label(c,text,u+ww/2,v+hh/2,color,11,'center','600')
+}
+function drawFixedPole(hemisphere,sample){
+ const years=sampleYears(activeAge),middle=activeAge<2?5:1,epoch=years[sample];
+ const d=POLE_DATA[activeAge][sample][hemisphere],background=POLE_DATA[activeAge][middle][hemisphere];
+ const frame=referenceFrame(meanPole(years[middle],hemisphere)),current=meanPole(epoch,hemisphere);
+ const candidate=unprojectSky(d.point,referenceFrame(current));
+ const rawTrack=TRACKS[activeAge].map(p=>projectSky(hemisphere==='south'?p.map(v=>-v):p,frame));
+ const {c,w,h}=canvas(hemisphere+'Sky');
+ if(w<20||h<20)return;
+ const cx=w/2,cy=h/2,r=Math.min(w,h)*.455,scale=r/15,xy=p=>[cx+p[0]*scale,cy-p[1]*scale];
+ const path=rawTrack.map(xy),selectedPoint=xy(projectSky(current,frame)),starPoint=xy(projectSky(candidate,frame));
  c.save();c.beginPath();c.arc(cx,cy,r,0,2*Math.PI);c.clip();
- circle(c,cx,cy,r,'#0d1d2a');
- for(let deg of [5,10,15])circle(c,cx,cy,deg*scale,null,'#2e4859',1);
- line(c,cx-r,cy,cx+r,cy,'#274251',.8,[3,5]);line(c,cx,cy-r,cx,cy+r,'#274251',.8,[3,5]);
- d.lines.forEach(([active,x1,y1,x2,y2])=>line(c,X(x1),Y(y1),X(x2),Y(y2),active?'#7197a8':'#334f62',active?1.4:0.8));
- d.stars.forEach(([x,y,mag])=>{const size=Math.max(1.1,Math.min(4.4,3.9-.51*mag));circle(c,X(x),Y(y),size,mag<2?'#eaf5ff':'#b5cbd8')});
- for(let deg of [5,10])label(c,deg+'°',cx+4,cy-deg*scale-5,'#8da5b4',10,'left');
- const sx=X(d.point[0]),sy=Y(d.point[1]);
- line(c,cx,cy,sx,sy,'#f3bc88',1.2,[3,4]);circle(c,sx,sy,8,null,'#f3bc88',1.5);circle(c,sx,sy,3.8,'#f3bc88');
- c.restore();circle(c,cx,cy,r,null,'#5a7b8a',1.1);
- // Crosshair for the geometric pole remains visible even when the candidate almost coincides.
- line(c,cx-6,cy,cx+6,cy,'#77dfd1',1.7);line(c,cx,cy-6,cx,cy+6,'#77dfd1',1.7);
- label(c,d.poleConstellation,cx,cy-r-11,'#b0c2cd',11,'center','600');
- const sx2=X(d.point[0]),sy2=Y(d.point[1]),tx=sx2<cx?Math.max(7,sx2-12):Math.min(w-7,sx2+12),ty=sy2<cy?Math.max(13,sy2-15):Math.min(h-13,sy2+15);
- label(c,d.name,tx,ty,'#f3bc88',11,sx2<cx?'right':'left','600');
+ circle(c,cx,cy,r,'#0b1a26');
+ for(let deg of [5,10,15])circle(c,cx,cy,deg*scale,null,'#263e4d',.8);
+ // Constant midpoint star field and guide lines. No repanning on epoch selection.
+ background.lines.forEach(([active,x1,y1,x2,y2])=>line(c,...xy([x1,y1]),...xy([x2,y2]),active?'#587f91':'#304c60',active?1.1:.8));
+ [...background.stars,[...background.point,background.mag]].forEach(([x,y,mag])=>{
+  const size=clamp(3.9-.52*mag,1.05,4.1);circle(c,...xy([x,y]),size,mag<2?'#f4f8ff':'#abc4d5')
+ });
+ // Muted constellation labels are kept behind the emphasized chronological path.
+ const labels=CONST_LABELS[activeAge][hemisphere==='north'?0:1],placed=[];
+ for(const [name,x,y] of labels){
+  const p=xy([x,y]);if(Math.hypot(x,y)>12.8)continue;
+  if(path.some(q=>Math.hypot(p[0]-q[0],p[1]-q[1])<20)||Math.hypot(p[0]-starPoint[0],p[1]-starPoint[1])<27||placed.some(q=>Math.hypot(p[0]-q[0],p[1]-q[1])<60))continue;
+  label(c,name,p[0],p[1],'#7a9baa',10,'center','500');placed.push(p)
+ }
+ strokeTrack(c,path,'#142b34',5);
+ strokeTrack(c,path,'#77dfd1',2.5);pathArrow(c,path[38],path[44],'#77dfd1',2);
+ const passed=clamp(Math.floor((epoch-AGE_ROOTS[activeAge])/(AGE_ROOTS[activeAge+1]-AGE_ROOTS[activeAge])*64),0,64);
+ if(passed>0)strokeTrack(c,path.slice(0,passed+1),'#a3eee1',3);
+ circle(c,...path[0],4,'#0b1a26','#a3eee1',1.4);circle(c,...path[32],2.7,'#77dfd1');circle(c,...path.at(-1),4,'#77dfd1');
+ line(c,...selectedPoint,...starPoint,'#f3bc88',1.2,[3,3]);
+ circle(c,...starPoint,6.2,null,'#f3bc88',1.6);circle(c,...starPoint,2.5,'#f3bc88');
+ c.restore();circle(c,cx,cy,r,null,'#416172',1);
+ poleMarker(c,...selectedPoint);
+ const occ=[[selectedPoint[0]-11,selectedPoint[1]-11,22,22],[starPoint[0]-7,starPoint[1]-7,14,14]];
+ chartLabel(c,d.name,...starPoint,'#f3bc88',occ,w,h,'below');
+ chartLabel(c,'Start',...path[0],'#b5e9e1',occ,w,h,'above');
+ chartLabel(c,'End',...path.at(-1),'#b5e9e1',occ,w,h,'above');
 }
+function drawPoleEarth(){
+ const {c,w,h}=canvas('poleEarth');
+ if(w<20||h<20)return;
+ const cx=w/2,cy=h/2,r=Math.min(w*.28,h*.22),a=(!poleOnly?data[selected].tilt:23.4)*RAD;
+ const vx=Math.sin(a),vy=-Math.cos(a),L=r*1.88;
+ const gradient=c.createRadialGradient(cx-r*.35,cy-r*.4,1,cx,cy,r);
+ gradient.addColorStop(0,'#416d80');gradient.addColorStop(1,'#162d3b');
+ circle(c,cx,cy,r,gradient,'#7498a7',1);
+ c.save();c.translate(cx,cy);c.rotate(a);
+ c.beginPath();c.ellipse(0,0,r,r*.30,0,0,Math.PI*2);c.strokeStyle='#7395a5';c.lineWidth=.8;c.stroke();
+ c.beginPath();c.ellipse(0,0,r*.43,r,0,0,Math.PI*2);c.stroke();c.restore();
+ const np=[cx+vx*L,cy+vy*L],sp=[cx-vx*L,cy-vy*L];
+ line(c,...sp,...np,'#77dfd1',1.7);circle(c,...np,3,'#77dfd1');circle(c,...sp,3,'#f3bc88');
+ label(c,'N',clamp(np[0]+9,8,w-8),clamp(np[1]-7,8,h-8),'#77dfd1',10,'center','700');
+ label(c,'S',clamp(sp[0]-9,8,w-8),clamp(sp[1]+7,8,h-8),'#f3bc88',10,'center','700');
+ $('poleEarthTilt').textContent=poleOnly?'Schematic':data[selected].tilt.toFixed(2)+'° tilt'
+}
+function renderPole(sample){
+ const samples=POLE_DATA[activeAge];sample=clamp(sample,0,samples.length-1);poleSample=sample;
+ const d=samples[sample],years=sampleYears(activeAge);
+ const ids=poleOnly?samples.map((_,i)=>i):[0,5,9];
+ $('cycleAge').textContent=AGE_SERIES[activeAge][0]+' '+AGE_SERIES[activeAge][1];
+ $('poleEpoch').textContent=d.year;
+ $('cycleRange').textContent='Age span · '+AGE_SERIES[activeAge][2];
+ $('poleDates').innerHTML=ids.map(i=>{
+  const title=i===0?'Beginning':i===samples.length-1?'End':activeAge===12&&i===2?'2026':'Middle';
+  return '<button class="pole-date '+(sample===i?'selected':'')+'" data-pole-sample="'+i+'" aria-pressed="'+(sample===i)+'">'+title+'<span>'+samples[i].year+'</span></button>'
+ }).join('');
+ const slider=$('poleSlider');slider.max=samples.length-1;slider.value=sample;slider.setAttribute('aria-valuetext',d.year);
+ $('poleStart').textContent=samples[0].year;$('poleEnd').textContent=samples.at(-1).year;
+ if(poleOnly)laterSeasonSigns();
+ drawCycle(years[sample]);
+ for(const h of ['north','south']){
+  const a=d[h],constellations=[...new Set(samples.map(s=>s[h].poleConstellation))];
+  $(h+'Caption').textContent='Pole travels through '+constellations.join(' → ');
+  $(h+'Result').innerHTML='<div class="subcaption">Nearest bright star at '+d.year+'</div><div class="pole-name">'+a.name+'</div><div class="pole-constellation">'+a.constellation+' · '+a.distance.toFixed(2)+'° from pole</div><div class="pole-constellation-pill">Actual pole: '+a.poleConstellation+'</div><div class="pole-detail">Catalog magnitude '+a.mag.toFixed(2)+(a.designation?' · HR '+a.hr:'')+'</div>';
+  $(h+'Sky').setAttribute('aria-label',h+' celestial pole path through '+constellations.join(', ')+'; selected '+d.year+' in '+a.poleConstellation+'; nearest bright star '+a.name+' in '+a.constellation+', '+a.distance.toFixed(2)+' degrees away');
+  drawFixedPole(h,sample)
+ }
+ drawPoleEarth()
+}
+function selectPoleSample(i){if(poleOnly)renderPole(i);else select(i)}
+$('poleDates').addEventListener('click',e=>{const b=e.target.closest('button[data-pole-sample]');if(b)selectPoleSample(+b.dataset.poleSample)});
+$('poleSlider').addEventListener('input',e=>selectPoleSample(+e.target.value));
 
 let selected=0,latitude=65,chartBounds=null,ageName='Pisces',data=makeData(PHASES_BY_AGE.Pisces);
 function selectAge(name){
