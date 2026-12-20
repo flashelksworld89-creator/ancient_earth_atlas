@@ -21,3 +21,9 @@ References (kept here rather than on the website):
 - [NASA: Milankovitch orbital cycles](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/).
 
 Validation: 2000 AD model nearest bright north pole star = Polaris, ~0.74° away. The 2026 sample = Polaris, ~0.62° away. The website's JavaScript was tested across all age and pole selections with simulated DOM and canvas interfaces. A browser-rendered visual QA pass is still needed.
+
+## Celestial motion visual update
+
+The north-pole cycle overview uses a J2000 ecliptic-pole-centered projection and shows the complete calendar path (slightly more than a single cycle). The selected age is highlighted. The two detailed age maps instead use a fixed 15° azimuthal equidistant frame centered at the age's middle sample: the reference star field and constellation guide geometry stay fixed while the selected pole moves along its modeled chronological trajectory. The gold star marker is transformed from the epoch-specific catalog result into the same fixed frame; the star background is illustrative at the middle epoch, not a simulation of every individual star's motion. The Earth diagram is a schematic; numerical tilt is shown only where established orbital data exist. The track calculation uses the Vondrák et al. coefficients as documented in the [ERFA long-term equator pole reference](https://github.com/liberfa/erfa/blob/master/src/ltpequ.c); chart label locations approximate the modern constellation figures.
+
+Runtime checks cover all 54 age epochs, both hemispheres, angular-distance preservation and the J2000 north pole. The detailed data and existing climate sections remain unchanged.
